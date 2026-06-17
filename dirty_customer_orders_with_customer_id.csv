@@ -1,0 +1,101 @@
+customer_id,order_id,customer_name,city,product,quantity,price_per_unit,order_date
+1,1.0,mohit,Bhopal,Chips,4.0,40,2025-03-02
+2,2.0,Aman,mumbai,Bread,3.0,60,2025-05-24
+3,3.0,Mohit,BHOPAL,Soap,1.0,40,2025-02-17
+4,4.0,Karan,mumbai,Shampoo,4.0,30,2025-06-14
+5,5.0,Riya,Indore,Soap,3.0,60,2025-02-12
+6,6.0,aman,Mumbai,Bread,,100,2025-06-09
+7,7.0,Karan ,BHOPAL,Eggs,4.0,30,2025-05-20
+8,,Neha,BHOPAL,Eggs,,20,2025-05-22
+9,9.0,Riya,bhopal,Milk,3.0,80,2025-03-13
+10,10.0,Aman,mumbai,Eggs,5.0,50,2025-02-05
+11,11.0,aman ,Mumbai,Bread,3.0,40,2025-03-31
+12,12.0,Aman ,Delhi,Biscuits,5.0,60,2025-03-06
+13,13.0,Pooja,Delhi,Oil,,80,2025-04-15
+14,14.0,Karan,BHOPAL,Chips,1.0,100,2025-06-09
+15,15.0,Karan ,bhopal,Oil,1.0,100,2025-02-06
+16,,pooja,Indore,Milk,1.0,60,2025-03-26
+17,17.0,karan ,delhi,Rice,4.0,50,2025-01-07
+18,18.0,riya,bhopal,Oil,2.0,60,2025-02-13
+19,,Sonia,bhopal,Milk,3.0,40,2025-06-30
+20,20.0,Pooja,delhi,Soap,4.0,60,2025-06-25
+21,21.0,Riya,Delhi,Chips,5.0,60,2025-06-30
+22,22.0,Mohit,Mumbai,Eggs,3.0,30,2025-05-06
+23,23.0,Mohit,Delhi,Eggs,3.0,30,2025-01-21
+24,24.0,Riya,bhopal,Oil,1.0,60,2025-04-21
+25,25.0,Riya,BHOPAL,Rice,,40,2025-05-09
+26,26.0,Sonia,Delhi,Oil,4.0,60,2025-03-18
+27,27.0,Mohit,Indore,Chips,,50,2025-03-03
+28,28.0,Vikas,Delhi,Chips,2.0,30,2025-01-23
+29,29.0,Pooja,Mumbai,Oil,3.0,50,2025-06-03
+30,30.0,Karan,delhi,Eggs,1.0,60,2025-02-01
+31,31.0,Aman,Indore,Oil,,60,2025-01-12
+32,32.0,Rahul ,BHOPAL,Bread,,100,2025-03-26
+33,,Aman,Mumbai,Chips,4.0,30,2025-06-11
+34,34.0,Aman,Mumbai,Soap,1.0,60,2025-01-04
+35,35.0,Aman,bhopal,Biscuits,,80,2025-05-31
+36,36.0,Ankit,INDORE,Chips,,20,2025-03-15
+37,37.0,Rahul,INDORE,Chips,4.0,30,2025-05-27
+38,38.0,Ankit,delhi,Chips,2.0,20,2025-01-18
+39,39.0,karan,Mumbai,Rice,,100,2025-04-10
+40,,Neha,mumbai,Juice,4.0,100,2025-03-26
+41,41.0,Sonia,BHOPAL,Chips,1.0,60,2025-06-04
+42,42.0,Riya ,delhi,Bread,2.0,30,2025-02-20
+43,43.0,Vikas ,Bhopal,Juice,4.0,30,2025-04-26
+44,44.0,Sonia,mumbai,Eggs,4.0,80,2025-06-03
+45,45.0,Pooja,Indore,Biscuits,4.0,60,2025-05-24
+46,46.0,Riya,mumbai,Chips,1.0,80,2025-01-08
+47,47.0,Rahul,Delhi,Soap,5.0,50,2025-04-02
+48,48.0,pooja,BHOPAL,Juice,2.0,30,2025-04-13
+49,49.0,karan,Mumbai,Eggs,5.0,100,2025-05-23
+50,50.0,Rahul ,mumbai,Milk,5.0,50,2025-03-27
+51,51.0,riya,Bhopal,Eggs,1.0,60,2025-04-25
+52,52.0,Rahul,mumbai,Biscuits,,20,2025-03-20
+53,53.0,Rahul,Bhopal,Bread,,100,2025-06-22
+54,54.0,Karan,Delhi,Shampoo,5.0,20,2025-01-13
+55,55.0,Ankit,Bhopal,Eggs,3.0,80,2025-06-15
+56,56.0,Aman,Indore,Soap,5.0,40,2025-03-12
+57,57.0,Karan,Mumbai,Chips,3.0,40,2025-06-28
+58,58.0,Neha,Mumbai,Chips,3.0,60,2025-06-03
+59,59.0,Aman ,Delhi,Soap,3.0,40,2025-04-09
+60,60.0,Mohit,INDORE,Chips,,30,2025-06-14
+61,61.0,Aman ,Mumbai,Eggs,5.0,80,2025-04-10
+62,62.0,Sonia ,INDORE,Rice,2.0,60,2025-03-16
+63,63.0,Mohit,Delhi,Juice,,60,2025-04-03
+64,64.0,Riya,delhi,Chips,4.0,60,2025-06-22
+65,65.0,Riya ,mumbai,Bread,2.0,50,2025-03-01
+66,66.0,Karan,Mumbai,Oil,2.0,100,2025-02-27
+67,67.0,Vikas,Mumbai,Bread,,50,2025-04-05
+68,68.0,Pooja,Indore,Bread,1.0,40,2025-03-08
+69,69.0,Ankit ,INDORE,Shampoo,2.0,60,2025-05-21
+70,70.0,Karan,Delhi,Eggs,4.0,20,2025-01-01
+71,71.0,karan,bhopal,Shampoo,,20,2025-04-18
+72,72.0,Karan,mumbai,Oil,2.0,60,2025-02-15
+73,73.0,Karan,BHOPAL,Soap,4.0,60,2025-04-22
+74,74.0,Rahul ,delhi,Chips,,80,2025-03-14
+75,75.0,Mohit,delhi,Oil,2.0,60,2025-04-08
+76,76.0,Neha,INDORE,Juice,,40,2025-04-02
+77,77.0,pooja,INDORE,Rice,3.0,40,2025-06-12
+78,78.0,sonia,bhopal,Milk,,40,2025-02-01
+79,79.0,mohit,mumbai,Soap,2.0,30,2025-01-18
+80,80.0,Riya ,Bhopal,Oil,5.0,50,2025-01-19
+81,81.0,Ankit,Delhi,Oil,1.0,60,2025-04-19
+82,82.0,Sonia,bhopal,Juice,2.0,60,2025-03-13
+83,83.0,Aman,INDORE,Bread,4.0,60,2025-01-03
+84,84.0,Sonia,Indore,Milk,1.0,80,2025-05-17
+85,85.0,riya,Mumbai,Oil,2.0,80,2025-01-23
+86,86.0,Ankit ,bhopal,Chips,1.0,40,2025-05-23
+87,87.0,Mohit,Indore,Rice,1.0,40,2025-05-23
+88,88.0,Neha,mumbai,Chips,5.0,60,2025-06-20
+89,,Ankit,bhopal,Milk,3.0,60,2025-06-02
+90,90.0,rahul,INDORE,Milk,3.0,100,2025-04-10
+91,,Mohit,Delhi,Biscuits,5.0,20,2025-04-01
+92,92.0,Pooja,INDORE,Biscuits,5.0,40,2025-01-20
+93,93.0,Vikas ,Delhi,Chips,5.0,60,2025-03-12
+94,94.0,Sonia ,Bhopal,Milk,,30,2025-04-22
+95,95.0,Mohit,INDORE,Chips,3.0,30,2025-01-31
+96,96.0,vikas,Delhi,Chips,5.0,80,2025-01-13
+97,97.0,vikas,mumbai,Biscuits,3.0,40,2025-01-20
+98,98.0,pooja,bhopal,Bread,2.0,80,2025-06-25
+99,99.0,Rahul,BHOPAL,Soap,1.0,100,2025-03-01
+100,100.0,Ankit,BHOPAL,Biscuits,4.0,80,2025-06-08

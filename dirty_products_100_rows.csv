@@ -1,0 +1,101 @@
+product_id,product_name,category,price,stock_quantity
+1,camera,Electronics ,-96.0,
+2,KEYBOARD,,273.0,51.0
+3,KEYBOARD,Electronics ,1912.0,66.0
+4,printer,electronics,-59.0,60.0
+5,mouse,Electronics ,620.0,
+6,headphones,Electronics ,-83.0,
+7,PRINTER,Gadgets,1388.0,64.0
+8, Mouse,Gadgets,-74.0,41.0
+9,mouse,,-89.0,13.0
+10,Tablet ,electronics,-93.0,6.0
+11,Keyboard ,Gadgets,,59.0
+15,camera,Gadgets,,
+10,PRINTER,Tech,-59.0,
+14,Keyboard ,Electronics,-78.0,
+15,Mouse,,142.0,73.0
+16,headphones,electronics,408.0,36.0
+17,Tablet ,Tech,-14.0,23.0
+13,Camera,,1906.0,44.0
+17,Mouse ,Electronics ,1178.0,
+20,CAMERA,Electronics,-48.0,11.0
+21,Headphones ,Tech,,
+22,Keyboard,Electronics,1000.0,
+5,mouse,Electronics,,81.0
+11,LAPTOP,Gadgets,,55.0
+16,Headphones ,Tech,,
+26,Printer ,Gadgets,,
+8,laptop,Gadgets,1387.0,5.0
+18, Mouse,Electronics,,34.0
+7,Tablet ,electronics,,41.0
+1,Tablet ,Tech,622.0,92.0
+1,Laptop ,,-21.0,88.0
+12,Camera,Electronics ,1856.0,
+17,Tablet ,electronics,870.0,70.0
+6,Monitor ,Gadgets,-34.0,21.0
+16,TABLET,Tech,,
+36,keyboard,electronics,-61.0,
+37,mouse,,,19.0
+7,Mouse ,Gadgets,-90.0,
+39,Laptop,Electronics ,179.0,54.0
+11,Monitor,,,24.0
+41,keyboard,Gadgets,,
+42,camera,Electronics,-17.0,86.0
+5,LAPTOP,Tech,,44.0
+7,CAMERA,Tech,920.0,
+18,Headphones ,electronics,1111.0,27.0
+46,tablet,Gadgets,-72.0,60.0
+16,PRINTER,Tech,-49.0,
+6, Mouse,electronics,-82.0,20.0
+9,laptop,Gadgets,,5.0
+50,camera,Electronics,892.0,100.0
+1,Headphones ,Tech,305.0,3.0
+52,HEADPHONES,electronics,,
+53,monitor,electronics,-97.0,100.0
+54,MONITOR,Electronics,,
+55,PRINTER,,-92.0,
+10,headphones,Electronics,688.0,
+8, Laptop,Electronics,-24.0,
+58,monitor,Tech,,27.0
+18,Tablet ,Electronics ,139.0,42.0
+60,Printer ,Electronics ,-24.0,40.0
+61,Headphones,,1156.0,85.0
+19,Keyboard ,Electronics ,,2.0
+1,headphones,Gadgets,1508.0,7.0
+64, Camera,Gadgets,1563.0,67.0
+65, Headphones,Electronics ,1490.0,93.0
+66,Mouse ,electronics,-21.0,
+8,Laptop ,Electronics ,,46.0
+68,Printer,electronics,-93.0,
+69,keyboard,Electronics ,1002.0,36.0
+70,camera,electronics,1362.0,
+20,monitor,Gadgets,,
+72, Monitor,electronics,-44.0,
+16,Monitor,Electronics ,1279.0,
+74,Camera ,Tech,419.0,12.0
+75,Monitor,Gadgets,825.0,79.0
+76,Printer,Electronics,-82.0,87.0
+77,Headphones,Tech,,
+78,Headphones,electronics,1561.0,
+16,laptop,Tech,-60.0,
+13,MOUSE,electronics,,
+3,mouse,Electronics,1707.0,70.0
+4,tablet,Gadgets,-92.0,51.0
+4,MOUSE,Gadgets,,69.0
+4,camera,electronics,1517.0,29.0
+5,headphones,Electronics ,-52.0,
+86,Printer ,electronics,,
+2,monitor,Tech,-23.0,
+12,Tablet ,electronics,-17.0,
+89, Headphones,Electronics,1556.0,0.0
+90,Monitor ,Electronics ,60.0,
+9,printer,Electronics,-13.0,69.0
+12,Tablet ,Tech,-27.0,
+93,MONITOR,Electronics,,16.0
+5,Tablet ,Gadgets,-28.0,
+7,Tablet ,Tech,1759.0,8.0
+96,tablet,Tech,1149.0,12.0
+97,Camera ,electronics,-60.0,32.0
+9,Printer ,,,22.0
+99,headphones,Tech,1990.0,
+100, Laptop,Gadgets,711.0,21.0

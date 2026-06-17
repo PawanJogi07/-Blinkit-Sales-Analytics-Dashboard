@@ -1,0 +1,101 @@
+product_id,product_name,category,price,stock_quantity
+1.0,Soap,Personal Care,30,
+2.0,Chips,Beverages,60 ,20
+3.0,oil,Dairy,30,10
+4.0,milk,SNACKS,20,20
+5.0,Eggs,Bakery, 40,30 
+6.0,Juice,dairy,,30 
+7.0,Chips,Bakery,80,
+8.0,Soap,Bakery,60,
+9.0, Rice,Bakery,100,10
+10.0,Oil,Grocery,,10
+11.0,Oil,Grocery, 40,40
+12.0,Shampoo,Grocery, 40,
+13.0,BREAD,Beverages,20,20
+14.0,Juice,Grocery,80, 25
+15.0,Eggs,Bakery,100, 25
+16.0,Eggs,SNACKS,100,30
+17.0,Soap,Grocery,,40
+18.0,BREAD,Snacks, 40,40
+19.0,Soap,SNACKS,30,
+20.0,Bread,Personal Care,40,30 
+21.0,Chips,Personal Care,100, 25
+22.0,Milk,Beverages,20,30 
+23.0,Biscuits,Bakery,40,30 
+24.0,oil,Beverages, 40,
+25.0,Eggs,Grocery,30,30
+26.0,Milk,Personal Care,80,50
+27.0,Soap,Beverages,60 ,20
+28.0,Chips,Snacks,60 ,10
+29.0,milk,dairy,60 ,30 
+30.0,Juice,Dairy, 40,20
+31.0,BREAD,Personal Care,100,30 
+32.0,Biscuits,Personal Care, 40,40
+33.0,BREAD,Beverages,80,40
+34.0,milk,SNACKS,80,30 
+35.0,Oil,Beverages,60,50
+36.0,Eggs,Snacks, 40,30
+37.0,Soap,Dairy,, 25
+38.0,Shampoo,Beverages,60,
+39.0,Milk,Dairy,30,30 
+40.0,Bread,Snacks,80,10
+41.0,Juice,dairy,40, 25
+42.0,Juice,Personal Care,100,
+43.0,oil,Dairy,30,20
+44.0,Milk,Snacks, 40, 25
+45.0,Milk,Dairy,60 ,10
+46.0,Juice,Grocery,30, 25
+47.0,Soap,Grocery, 40,50
+48.0,eggs ,Beverages,40,10
+49.0,milk,Beverages,40, 25
+50.0,Eggs,Beverages,80,
+51.0,Milk,Personal Care,,50
+52.0,oil,SNACKS, 40,20
+53.0,Juice,Personal Care,60,30 
+54.0,Rice,Bakery,100, 25
+55.0,BREAD,Personal Care,80,50
+56.0, Rice,dairy, 40,30
+57.0,eggs ,Beverages, 40, 25
+58.0,Shampoo,Dairy,80,
+59.0,Rice,Snacks,100,40
+60.0,eggs ,Snacks,60,30
+61.0,Bread,SNACKS,100,30
+62.0,Milk,SNACKS,30,20
+,Bread,dairy, 40,20
+64.0,Rice,SNACKS,60,
+65.0,Milk,Snacks,,40
+66.0, Rice,Snacks,100,50
+67.0,eggs ,Dairy,20,30
+68.0,milk,Beverages, 40, 25
+69.0,Soap,Grocery,60 ,40
+70.0,eggs ,Personal Care,60 ,50
+71.0,Oil,Beverages,,30
+72.0,Milk,dairy,30,10
+73.0,BREAD,Snacks,,40
+74.0,Soap,Beverages,60 ,30 
+75.0,Oil,Grocery,80,20
+76.0,Juice,Bakery, 40,20
+77.0,Rice,Dairy,60 ,40
+78.0,Milk,Beverages,50,50
+79.0,Biscuits,Snacks,50,50
+80.0,Shampoo,Personal Care,40,30 
+81.0,Oil,Personal Care,60,30 
+82.0, Rice,Grocery,40,40
+83.0, Rice,Beverages,60,
+84.0,eggs ,dairy,80,10
+85.0,BREAD,Grocery,,20
+86.0,Chips,Grocery,20, 25
+87.0,Oil,dairy,80,
+88.0,Rice,SNACKS,60 ,20
+89.0,Oil,SNACKS,40, 25
+90.0,BREAD,Snacks,,
+,eggs ,SNACKS,40,
+92.0,Bread,Personal Care, 40,
+93.0,oil,Beverages,60,
+94.0,BREAD,Grocery,60 , 25
+95.0,Eggs,Snacks,100,10
+96.0,Chips,Dairy,,30 
+97.0, Rice,Bakery, 40,
+98.0,Shampoo,Dairy,40,
+99.0,oil,SNACKS,30,30 
+100.0,Juice,Grocery,40,20
